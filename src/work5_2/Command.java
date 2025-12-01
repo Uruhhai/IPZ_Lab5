@@ -1,9 +1,13 @@
 package work5_2;
 
 /**
- * Command interface for performing actions on RequestQueue.
- * Supports execute() and undo().
+ * Інтерфейс команд для виконання дій у RequestQueue.
+ * Підтримує execute() та undo().
+ *
+ * @author Закліковський Євген
+ *
  */
+
 public interface Command {
 
     void execute();

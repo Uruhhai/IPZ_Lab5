@@ -1,8 +1,11 @@
 package work5_2;
 
 /**
- * Command that removes a request from the queue.
- * Supports undo() that restores the removed request.
+ * Команда, яка видаляє запит із черги.
+ * Підтримує функцію undo(), яка відновлює видалений запит.
+ *
+ * @author Закліковський Євген
+ *
  */
 public class RemoveRequestCommand implements Command {
 

@@ -1,9 +1,13 @@
 package work5_2;
 
 /**
- * Command that changes the priority of a specific HttpRequest.
- * undo() restores the old priority.
+ * Команда, яка змінює пріоритет певного HttpRequest.
+ * undo() відновлює старий пріоритет.
+ *
+ * @author Закліковський Євген
+ *
  */
+
 public class ChangePriorityCommand implements Command {
 
     private final RequestQueue queue;

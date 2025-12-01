@@ -1,7 +1,10 @@
 package work5_2;
 
 /**
- * Demonstrates the Command pattern applied to a queue of HTTP requests.
+ * Демонструє шаблон Command, застосований до черги HTTP-запитів.
+ *
+ * @author Закліковський Євген
+ *
  */
 public class Main {
 

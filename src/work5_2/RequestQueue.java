@@ -5,9 +5,12 @@ import java.util.Comparator;
 import java.util.List;
 
 /**
- * Represents a queue of HTTP requests.
- * It does not know anything about Command operations.
- * All changes come from Command objects.
+ * Представляє чергу HTTP-запитів.
+ * Не знає нічого про операції Command.
+ * Усі зміни надходять від об'єктів Command.
+ *
+ * @author Закліковський Євген
+ *
  */
 public class RequestQueue {
 

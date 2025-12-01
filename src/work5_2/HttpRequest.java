@@ -1,9 +1,13 @@
 package work5_2;
 
 /**
- * Represents a single HTTP request with URL, method, priority and ID.
- * This object is stored inside RequestQueue and manipulated via Commands.
+ * Представляє один HTTP-запит з URL-адресою, методом, пріоритетом та ідентифікатором.
+ * Цей об'єкт зберігається всередині RequestQueue та обробляється за допомогою команд.
+ *
+ * @author Закліковський Євген
+ *
  */
+
 public class HttpRequest {
     private final String id;
     private String url;

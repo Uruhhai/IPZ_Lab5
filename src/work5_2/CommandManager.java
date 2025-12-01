@@ -3,7 +3,10 @@ package work5_2;
 import java.util.Stack;
 
 /**
- * Invoker class that executes commands and stores history for undo.
+ * Invoker, який виконує команди та зберігає історію для скасування.
+ *
+ * @author Закліковський Євген
+ *
  */
 public class CommandManager {
 
